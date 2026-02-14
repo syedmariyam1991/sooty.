@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariyam Siddiqui - Empowering Women to Rise & Shine ✨</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f8fafc;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-bg {
+            background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), 
+                        url('https://www.transparenttextures.com/patterns/cubes.png');
+        }
+
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .whatsapp-btn {
+            background-color: #25D366;
+            transition: all 0.3s ease;
+        }
+
+        .whatsapp-btn:hover {
+            background-color: #128C7E;
+            transform: scale(1.05);
+        }
+
+        /* FAQ Accordion */
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+
+        .faq-active .faq-content {
+            max-height: 200px;
+        }
+
+        .faq-active i {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="hero-bg">
+
+    <header class="max-w-6xl mx-auto px-4 pt-12 pb-16 text-center">
+        <div class="inline-block px-4 py-2 rounded-full bg-pink-100 text-pink-600 font-semibold text-sm mb-6">
+            🚺 Women Only Community
+        </div>
+        <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+            Trained <span class="gradient-text">0 Students</span><br>
+            From Unskilled to Professionals
+        </h1>
+        
+        <div class="flex flex-col md:flex-row items-center justify-center gap-12 mt-12">
+            <div class="relative">
+                <div class="w-64 h-64 md:w-80 md:h-80 rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+                    <img src="https://i.ibb.co/6JpR2nQB/mariyam-mam-npicc.jpg" alt="Mariyam Siddiqui" class="w-full h-full object-cover">
+                </div>
+                <div class="absolute -bottom-6 -right-6 bg-white p-4 rounded-xl shadow-lg text-left hidden md:block">
+                    <p class="text-sm font-bold text-gray-800">💫 Your Coach</p>
+                    <p class="text-xs text-gray-500">Available 24/7</p>
+                </div>
+            </div>
+
+            <div class="text-left max-w-md">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Hi, I'm Mariyam Siddiqui</h2>
+                <ul class="space-y-3 text-gray-600 mb-8">
+                    <li class="flex items-center gap-3"><i class="fas fa-graduation-cap text-pink-500"></i> CS Engineer</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-user-tie text-pink-500"></i> Career Counsellor</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-laptop-code text-pink-500"></i> Digital Skills Coach</li>
+                </ul>
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-pink-50 mb-8">
+                    <h3 class="font-bold text-pink-600 mb-2">🎯 Mera Vision:</h3>
+                    <p class="text-gray-700 italic">"Empowering Females to Empower"</p>
+                </div>
+                <a href="https://wa.me/918755268541" class="whatsapp-btn text-white px-8 py-4 rounded-full font-bold flex items-center justify-center gap-2 shadow-lg w-full md:w-auto">
+                    <i class="fab fa-whatsapp text-xl"></i> Connect on WhatsApp
+                </a>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-6 mt-20 max-w-4xl mx-auto">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                <div class="text-3xl font-bold text-gray-900">0</div>
+                <div class="text-sm text-gray-500">Years Experience</div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                <div class="text-3xl font-bold text-gray-900">0</div>
+                <div class="text-sm text-gray-500">Community Members</div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 col-span-2 md:col-span-1">
+                <div class="text-3xl font-bold text-pink-500">100%</div>
+                <div class="text-sm text-gray-500">Support System</div>
+            </div>
+        </div>
+    </header>
+
+    <section class="bg-white py-20 px-4">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-12">What Happens When You Join?</h2>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="p-6 bg-gray-50 rounded-2xl card-hover">
+                    <div class="w-12 h-12 bg-pink-500 text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold">1</div>
+                    <h3 class="font-bold mb-2">Instant Connection</h3>
+                    <p class="text-sm text-gray-600">Direct WhatsApp access to Mariyam</p>
+                </div>
+                <div class="p-6 bg-gray-50 rounded-2xl card-hover">
+                    <div class="w-12 h-12 bg-pink-500 text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold">2</div>
+                    <h3 class="font-bold mb-2">Complete Access</h3>
+                    <p class="text-sm text-gray-600">Proven step-by-step training system</p>
+                </div>
+                <div class="p-6 bg-gray-50 rounded-2xl card-hover">
+                    <div class="w-12 h-12 bg-pink-500 text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold">3</div>
+                    <h3 class="font-bold mb-2">Daily Mentorship</h3>
+                    <p class="text-sm text-gray-600">24/7 support & community access</p>
+                </div>
+                <div class="p-6 bg-gray-50 rounded-2xl card-hover">
+                    <div class="w-12 h-12 bg-pink-500 text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold">4</div>
+                    <h3 class="font-bold mb-2">Start Learning</h3>
+                    <p class="text-sm text-gray-600">Begin your journey from Week 1</p>
+                </div>
+            </div>
+            <a href="#form-section" class="inline-block mt-12 bg-gray-900 text-white px-10 py-4 rounded-full font-bold hover:bg-black transition-colors">
+                Get Started Now
+            </a>
+        </div>
+    </section>
+
+    <section class="py-20 px-4 max-w-4xl mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-12">Frequently Asked Questions</h2>
+        <div class="space-y-4">
+            <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+                <button class="w-full flex items-center justify-between p-6 text-left" onclick="toggleFaq(this)">
+                    <span class="font-semibold">What kind of skills will I learn?</span>
+                    <i class="fas fa-chevron-down text-gray-400 transition-transform"></i>
+                </button>
+                <div class="faq-content px-6 pb-6 text-gray-600">
+                    Digital skills: social media management, content creation, digital marketing. 100% practical training.
+                </div>
+            </div>
+            <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+                <button class="w-full flex items-center justify-between p-6 text-left" onclick="toggleFaq(this)">
+                    <span class="font-semibold">Is this program legitimate & safe?</span>
+                    <i class="fas fa-chevron-down text-gray-400 transition-transform"></i>
+                </button>
+                <div class="faq-content px-6 pb-6 text-gray-600">
+                    Authentic training program. 1000+ community members learning together. Verify credentials.
+                </div>
+            </div>
+            <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+                <button class="w-full flex items-center justify-between p-6 text-left" onclick="toggleFaq(this)">
+                    <span class="font-semibold">How much time daily?</span>
+                    <i class="fas fa-chevron-down text-gray-400 transition-transform"></i>
+                </button>
+                <div class="faq-content px-6 pb-6 text-gray-600">
+                    Just 2-3 hours daily. Flexible for everyone.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="form-section" class="py-20 px-4 bg-gray-900 text-white">
+        <div class="max-w-xl mx-auto">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold mb-4">🚀 Start Your Journey</h2>
+                <p class="text-gray-400">Fill details to get started via WhatsApp</p>
+            </div>
+            
+            <form id="whatsappForm" class="space-y-6">
+                <div>
+                    <label class="block text-sm font-medium mb-2">Full Name *</label>
+                    <input type="text" id="fullName" required class="w-full px-4 py-3 rounded-xl bg-gray-800 border border-gray-700 text-white focus:ring-2 focus:ring-pink-500 outline-none">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium mb-2">Phone *</label>
+                    <input type="tel" id="phone" required class="w-full px-4 py-3 rounded-xl bg-gray-800 border border-gray-700 text-white focus:ring-2 focus:ring-pink-500 outline-none">
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Age *</label>
+                        <input type="number" id="age" required class="w-full px-4 py-3 rounded-xl bg-gray-800 border border-gray-700 text-white focus:ring-2 focus:ring-pink-500 outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Gender *</label>
+                        <select id="gender" required class="w-full px-4 py-3 rounded-xl bg-gray-800 border border-gray-700 text-white focus:ring-2 focus:ring-pink-500 outline-none">
+                            <option value="Female">Female</option>
+                            <option value="Male">Male</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium mb-2">Profession *</label>
+                    <select id="profession" required class="w-full px-4 py-3 rounded-xl bg-gray-800 border border-gray-700 text-white focus:ring-2 focus:ring-pink-500 outline-none">
+                        <option value="Student">Student</option>
+                        <option value="Housewife">Housewife</option>
+                        <option value="Working Professional">Working Professional</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <button type="submit" class="w-full whatsapp-btn text-white py-4 rounded-xl font-bold text-lg flex items-center justify-center gap-2">
+                    <i class="fab fa-whatsapp"></i> Send to WhatsApp
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-gray-500 border-t">
+        <p>© 2024 Mariyam Siddiqui. All Rights Reserved.</p>
+        <p class="text-sm mt-2 font-semibold">Empowering Females to Empower</p>
+    </footer>
+
+    <script>
+        // FAQ Toggle Logic
+        function toggleFaq(button) {
+            const item = button.parentElement;
+            item.classList.toggle('faq-active');
+        }
+
+        // Form Submission Logic
+        document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('fullName').value;
+            const phone = document.getElementById('phone').value;
+            const age = document.getElementById('age').value;
+            const gender = document.getElementById('gender').value;
+            const profession = document.getElementById('profession').value;
+            
+            const message = `Hello Mariyam Ma'am, I want to join your community!%0A%0A` +
+                            `📝 *Name:* ${name}%0A` +
+                            `📞 *Phone:* ${phone}%0A` +
+                            `🎂 *Age:* ${age}%0A` +
+                            `🚻 *Gender:* ${gender}%0A` +
+                            `💼 *Profession:* ${profession}`;
+            
+            window.open(`https://wa.me/918755268541?text=${message}`, '_blank');
+        });
+    </script>
+</body>
+</html>
